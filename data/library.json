@@ -1,27 +1,5 @@
 {
   "version": 1,
-  "updatedAtMillis": 1796574093869,
-  "resources": [
-    {
-      "id": "book_2a6148abc619",
-      "title": "jsjsh",
-      "description": "sjjs",
-      "categoryId": "cat_other",
-      "categoryName": "Other",
-      "author": "",
-      "language": "English",
-      "fileType": "OTHER",
-      "mimeType": "application/zip",
-      "fileName": "Iqra-Admin-Clean-Rebuild.zip",
-      "fileUrl": "https://raw.githubusercontent.com/razan1153n/Iqra-library-/main/books/other/book_2a614_Iqra-Admin-Clean-Rebuild.zip",
-      "storagePath": "books/other/book_2a614_Iqra-Admin-Clean-Rebuild.zip",
-      "tags": [],
-      "featured": false,
-      "published": true,
-      "fileSizeBytes": 10067,
-      "downloadCount": 0,
-      "createdAtMillis": 1796573693146,
-      "updatedAtMillis": 1796573693146
-    }
-  ]
+  "updatedAtMillis": 1796574103279,
+  "resources": []
 }
