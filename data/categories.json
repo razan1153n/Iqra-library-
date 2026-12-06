@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAtMillis": 1796573642683,
+  "updatedAtMillis": 1796574542343,
   "categories": [
     {
       "id": "cat_quran",
@@ -11,7 +11,9 @@
       "sortOrder": 0,
       "published": true,
       "createdAtMillis": 1796573642680,
-      "updatedAtMillis": 1796573642680
+      "updatedAtMillis": 1796574542342,
+      "bannerUrl": "https://raw.githubusercontent.com/razan1153n/iqra-library-/main/covers/categories/quran_1796574520810.jpg",
+      "bannerStoragePath": "covers/categories/quran_1796574520810.jpg"
     },
     {
       "id": "cat_tafsir",
