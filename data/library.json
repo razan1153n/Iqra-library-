@@ -1,27 +1,5 @@
 {
   "version": 1,
-  "updatedAtMillis": 1796574174214,
-  "resources": [
-    {
-      "id": "book_1c09e34ee780",
-      "title": "Vi-Prepaid-Family-TnC",
-      "description": "",
-      "categoryId": "cat_quran",
-      "categoryName": "Quran",
-      "author": "",
-      "language": "English",
-      "fileType": "PDF",
-      "mimeType": "application/pdf",
-      "fileName": "Vi-Prepaid-Family-TnC.pdf",
-      "fileUrl": "https://raw.githubusercontent.com/razan1153n/iqra-library-/main/books/quran/book_1c09e_Vi-Prepaid-Family-TnC.pdf",
-      "storagePath": "books/quran/book_1c09e_Vi-Prepaid-Family-TnC.pdf",
-      "tags": [],
-      "featured": false,
-      "published": true,
-      "fileSizeBytes": 168371,
-      "downloadCount": 0,
-      "createdAtMillis": 1796574170824,
-      "updatedAtMillis": 1796574170824
-    }
-  ]
+  "updatedAtMillis": 1796574272328,
+  "resources": []
 }
