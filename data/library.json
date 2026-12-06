@@ -1,5 +1,27 @@
 {
   "version": 1,
-  "updatedAtMillis": 1796574272328,
-  "resources": []
+  "updatedAtMillis": 1796574354331,
+  "resources": [
+    {
+      "id": "book_eb49aa6e767f",
+      "title": "room_members_C1-C8",
+      "description": "",
+      "categoryId": "cat_quran",
+      "categoryName": "Quran",
+      "author": "",
+      "language": "English",
+      "fileType": "PDF",
+      "mimeType": "application/pdf",
+      "fileName": "room_members_C1-C8.pdf",
+      "fileUrl": "https://raw.githubusercontent.com/razan1153n/iqra-library-/main/books/quran/book_eb49a_room_members_C1-C8.pdf",
+      "storagePath": "books/quran/book_eb49a_room_members_C1-C8.pdf",
+      "tags": [],
+      "featured": false,
+      "published": true,
+      "fileSizeBytes": 49971,
+      "downloadCount": 0,
+      "createdAtMillis": 1796574349544,
+      "updatedAtMillis": 1796574349544
+    }
+  ]
 }
