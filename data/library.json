@@ -1,28 +1,7 @@
 {
   "version": 1,
-  "updatedAtMillis": 1796574014802,
+  "updatedAtMillis": 1796574093869,
   "resources": [
-    {
-      "id": "book_80e231e013d7",
-      "title": "Screenshot_20261129-174102",
-      "description": "ucu",
-      "categoryId": "cat_quran",
-      "categoryName": "Quran",
-      "author": "ydyd",
-      "language": "English",
-      "fileType": "IMAGE",
-      "mimeType": "image/jpeg",
-      "fileName": "Screenshot_20261129-174102.jpg",
-      "fileUrl": "https://raw.githubusercontent.com/razan1153n/iqra-library-/main/books/quran/book_80e23_Screenshot_20261129-174102.jpg",
-      "storagePath": "books/quran/book_80e23_Screenshot_20261129-174102.jpg",
-      "tags": [],
-      "featured": false,
-      "published": true,
-      "fileSizeBytes": 267600,
-      "downloadCount": 0,
-      "createdAtMillis": 1796574010877,
-      "updatedAtMillis": 1796574010877
-    },
     {
       "id": "book_2a6148abc619",
       "title": "jsjsh",
